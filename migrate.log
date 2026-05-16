@@ -1,0 +1,52 @@
+PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+
+Warning: Module "openssl" is already loaded in Unknown on line 0
+
+CodeIgniter v4.7.1-dev Command Line Tool - Server Time: 2026-03-02 17:09:35 UTC+00:00
+
+Running all new migrations...
+[CodeIgniter\Database\Exceptions\DatabaseException]
+Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+at SYSTEMPATH\Database\BaseConnection.php:465
+
+Backtrace:
+  1    SYSTEMPATH\Database\BaseConnection.php:654
+       CodeIgniter\Database\BaseConnection()->initialize()
+
+  2    SYSTEMPATH\Database\BaseConnection.php:1565
+       CodeIgniter\Database\BaseConnection()->query('SHOW TABLES FROM `db_absen_siswa`')
+
+  3    SYSTEMPATH\Database\BaseConnection.php:1585
+       CodeIgniter\Database\BaseConnection()->listTables()
+
+  4    SYSTEMPATH\Database\MigrationRunner.php:821
+       CodeIgniter\Database\BaseConnection()->tableExists('migrations')
+
+  5    SYSTEMPATH\Database\MigrationRunner.php:173
+       CodeIgniter\Database\MigrationRunner()->ensureTable()
+
+  6    SYSTEMPATH\Commands\Database\Migrate.php:89
+       CodeIgniter\Database\MigrationRunner()->latest(null)
+
+  7    SYSTEMPATH\CLI\SignalTrait.php:245
+       CodeIgniter\Commands\Database\Migrate::CodeIgniter\Commands\Database\{closure}()
+
+  8    SYSTEMPATH\Commands\Database\Migrate.php:88
+       CodeIgniter\Commands\Database\Migrate()->withSignalsBlocked(Object(Closure))
+
+  9    SYSTEMPATH\CLI\Commands.php:74
+       CodeIgniter\Commands\Database\Migrate()->run([])
+
+ 10    SYSTEMPATH\CLI\Console.php:47
+       CodeIgniter\CLI\Commands()->run('migrate', [])
+
+ 11    SYSTEMPATH\Boot.php:442
+       CodeIgniter\CLI\Console()->run()
+
+ 12    SYSTEMPATH\Boot.php:166
+       CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+
+ 13    ROOTPATH\spark:87
+       CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+

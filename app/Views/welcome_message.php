@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- Konfigurasi dibawah adalah untuk halaman default CodeIgniter Halaman Welcome Message -->
 <head>
     <meta charset="UTF-8">
     <title>Welcome to CodeIgniter 4!</title>

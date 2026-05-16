@@ -1,0 +1,105 @@
+PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+
+Warning: Module "openssl" is already loaded in Unknown on line 0
+
+CodeIgniter v4.7.1-dev Command Line Tool - Server Time: 2026-03-08 02:06:29 UTC+08:00
+
+CodeIgniter development server started on http://absen.smkn4takalar.id:8080
+Press Control-C to stop.
+[Sun Mar  8 02:06:29 2026] PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+[Sun Mar  8 02:06:29 2026] PHP Warning:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in Unknown on line 0
+[Sun Mar  8 02:06:29 2026] Failed to listen on absen.smkn4takalar.id:8080 (reason: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known. )
+<br />
+<b>Warning</b>:  Module "openssl" is already loaded in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in <b>Unknown</b> on line <b>0</b><br />
+CodeIgniter development server started on http://absen.smkn4takalar.id:8081
+Press Control-C to stop.
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] Failed to listen on absen.smkn4takalar.id:8081 (reason: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known. )
+<br />
+<b>Warning</b>:  Module "openssl" is already loaded in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in <b>Unknown</b> on line <b>0</b><br />
+CodeIgniter development server started on http://absen.smkn4takalar.id:8082
+Press Control-C to stop.
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] Failed to listen on absen.smkn4takalar.id:8082 (reason: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known. )
+<br />
+<b>Warning</b>:  Module "openssl" is already loaded in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in <b>Unknown</b> on line <b>0</b><br />
+CodeIgniter development server started on http://absen.smkn4takalar.id:8083
+Press Control-C to stop.
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] Failed to listen on absen.smkn4takalar.id:8083 (reason: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known. )
+<br />
+<b>Warning</b>:  Module "openssl" is already loaded in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in <b>Unknown</b> on line <b>0</b><br />
+CodeIgniter development server started on http://absen.smkn4takalar.id:8084
+Press Control-C to stop.
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] Failed to listen on absen.smkn4takalar.id:8084 (reason: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known. )
+<br />
+<b>Warning</b>:  Module "openssl" is already loaded in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in <b>Unknown</b> on line <b>0</b><br />
+CodeIgniter development server started on http://absen.smkn4takalar.id:8085
+Press Control-C to stop.
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] Failed to listen on absen.smkn4takalar.id:8085 (reason: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known. )
+<br />
+<b>Warning</b>:  Module "openssl" is already loaded in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in <b>Unknown</b> on line <b>0</b><br />
+CodeIgniter development server started on http://absen.smkn4takalar.id:8086
+Press Control-C to stop.
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] PHP Warning:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in Unknown on line 0
+[Sun Mar  8 02:06:30 2026] Failed to listen on absen.smkn4takalar.id:8086 (reason: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known. )
+<br />
+<b>Warning</b>:  Module "openssl" is already loaded in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in <b>Unknown</b> on line <b>0</b><br />
+CodeIgniter development server started on http://absen.smkn4takalar.id:8087
+Press Control-C to stop.
+[Sun Mar  8 02:06:31 2026] PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+[Sun Mar  8 02:06:31 2026] PHP Warning:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in Unknown on line 0
+[Sun Mar  8 02:06:31 2026] Failed to listen on absen.smkn4takalar.id:8087 (reason: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known. )
+<br />
+<b>Warning</b>:  Module "openssl" is already loaded in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in <b>Unknown</b> on line <b>0</b><br />
+CodeIgniter development server started on http://absen.smkn4takalar.id:8088
+Press Control-C to stop.
+[Sun Mar  8 02:06:31 2026] PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+[Sun Mar  8 02:06:31 2026] PHP Warning:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in Unknown on line 0
+[Sun Mar  8 02:06:31 2026] Failed to listen on absen.smkn4takalar.id:8088 (reason: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known. )
+<br />
+<b>Warning</b>:  Module "openssl" is already loaded in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in <b>Unknown</b> on line <b>0</b><br />
+CodeIgniter development server started on http://absen.smkn4takalar.id:8089
+Press Control-C to stop.
+[Sun Mar  8 02:06:31 2026] PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+[Sun Mar  8 02:06:31 2026] PHP Warning:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in Unknown on line 0
+[Sun Mar  8 02:06:31 2026] Failed to listen on absen.smkn4takalar.id:8089 (reason: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known. )
+<br />
+<b>Warning</b>:  Module "openssl" is already loaded in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in <b>Unknown</b> on line <b>0</b><br />
+CodeIgniter development server started on http://absen.smkn4takalar.id:8090
+Press Control-C to stop.
+[Sun Mar  8 02:06:31 2026] PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+[Sun Mar  8 02:06:31 2026] PHP Warning:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in Unknown on line 0
+[Sun Mar  8 02:06:31 2026] Failed to listen on absen.smkn4takalar.id:8090 (reason: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known. )
+<br />
+<b>Warning</b>:  Module "openssl" is already loaded in <b>Unknown</b> on line <b>0</b><br />
+<br />
+<b>Warning</b>:  Unknown: php_network_getaddresses: getaddrinfo for absen.smkn4takalar.id failed: No such host is known.  in <b>Unknown</b> on line <b>0</b><br />

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- Konfigurasi dibawah adalah untuk tampilan halaman error 400 (Bad Request) -->
 <head>
     <meta charset="utf-8">
     <title><?= lang('Errors.badRequest') ?></title>

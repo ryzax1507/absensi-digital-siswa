@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- Konfigurasi dibawah adalah untuk tampilan halaman error 404 (Halaman Tidak Ditemukan) -->
 <head>
     <meta charset="utf-8">
     <title><?= lang('Errors.pageNotFound') ?></title>
